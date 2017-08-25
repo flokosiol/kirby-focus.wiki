@@ -7,6 +7,7 @@ To add your website to the list, you can [add a comment to this issue](https://g
 - https://hsv-alzey.de
 - https://goldener-hahn.de
 - https://wisy.de
-- http://zieflekoch.de
-
+- https://zieflekoch.de
+- https://inprincipo.com
+- https://tedxsaclay.com
 
